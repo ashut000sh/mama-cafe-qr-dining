@@ -52,6 +52,10 @@ On the home page, click **Table 1** to act as a guest. Open `/kitchen` in anothe
 
 ## Run locally without Docker
 
+**Easiest:** double-click `START-WINDOWS.bat` (Windows) or run `./start-mac-linux.sh` (Mac/Linux). It installs everything, loads demo data and opens http://localhost:5173.
+
+Manual steps:
+
 Needs Python 3.11+ and Node 18+. SQLite is used automatically when `POSTGRES_DB` is not set.
 
 ```bash
