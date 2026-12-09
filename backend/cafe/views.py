@@ -104,6 +104,17 @@ def config_view(request):
     return Response(data)
 
 
+@api_view(["GET"])
+@permission_classes([AllowAny])
+def public_tables_view(request):
+    """Public list of active tables and their QR links (no login needed)."""
+    tables = DiningTable.objects.filter(is_active=True).order_by("number")
+    return Response([
+        {"number": t.number, "label": t.label, "seats": t.seats, "token": t.token, "busy": t.open_session is not None}
+        for t in tables
+    ])
+
+
 class TableMenuView(APIView):
     permission_classes = [AllowAny]
     throttle_classes = [ScopedRateThrottle]

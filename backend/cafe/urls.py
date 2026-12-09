@@ -13,6 +13,7 @@ router.register("manager/staff", views.StaffUserViewSet, basename="staff-user")
 
 urlpatterns = [
     path("config/", views.config_view),
+    path("public/tables/", views.public_tables_view),
     # auth
     path("auth/login/", views.LoginView.as_view()),
     path("auth/me/", views.MeView.as_view()),

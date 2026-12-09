@@ -12,7 +12,7 @@ Guests scan the card on their table, order from a live menu, watch their food go
 
 | Role | What they get |
 |---|---|
-| **Diner** (no login) | Tokenised table link `/t/<token>`, live menu with NPR prices, Nepali names, dietary tags and prep-time estimates, veg filter and search, cart with per-item notes, order tracker (polls every 5 s), Khalti checkout, privacy notice |
+| **Diner** (no login) | Public QR board at `/tables` with a code for every table, tokenised table link `/t/<token>`, live menu with NPR prices, Nepali names, dietary tags and prep-time estimates, veg filter and search, cart with per-item notes, order tracker (polls every 5 s), Khalti checkout, privacy notice |
 | **Kitchen** | Auto-refreshing kitchen display in three columns, wait timers that turn red when late, sound alert for new tickets, one-tap status buttons, mark dishes sold out |
 | **Server** | Staff-assisted ordering for guests without a phone, live floor map of tables, bill view, mark paid by cash or counter QR, close a table for the next party |
 | **Manager** | Today's dashboard (revenue, orders by hour, top dishes, average kitchen time), menu & category editor, tables with printable QR cards and token regeneration, payment-exception queue, staff accounts and roles |

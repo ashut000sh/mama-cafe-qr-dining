@@ -43,6 +43,12 @@ export default function Landing() {
             Fresh momo, Thakali sets and masala chiya, ordered straight to the kitchen. Servers are always
             happy to take your order the classic way too.
           </p>
+          <div className="hero-actions">
+            <Link className="btn btn-add btn-lg" to="/tables">
+              📱 Table QR codes: scan to order
+            </Link>
+            <span className="muted-light">No sign-in or account needed</span>
+          </div>
           {cfg && cfg.demo_tables.length > 0 && (
             <div className="demo-tables">
               <span>Try it as a guest:</span>

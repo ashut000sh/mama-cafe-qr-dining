@@ -2,6 +2,7 @@ import { ReactNode } from "react";
 import { Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { useAuth } from "./lib/util";
 import Landing from "./pages/Landing";
+import TableQRCodes from "./pages/TableQRCodes";
 import DinerApp from "./pages/DinerApp";
 import PaymentReturn from "./pages/PaymentReturn";
 import MockKhalti from "./pages/MockKhalti";
@@ -33,6 +34,7 @@ export default function App() {
   return (
     <Routes>
       <Route path="/" element={<Landing />} />
+      <Route path="/tables" element={<TableQRCodes />} />
       <Route path="/t/:token" element={<DinerApp />} />
       <Route path="/payment/return" element={<PaymentReturn />} />
       <Route path="/mock-khalti" element={<MockKhalti />} />

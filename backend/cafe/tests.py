@@ -29,6 +29,14 @@ class DinerFlowTests(APITestCase):
         items = items or [{"menu_item": self.momo.id, "quantity": 2, "price": "1"}]
         return self.client.post("/api/orders/", {"client_ref": ref, "items": items}, format="json", **self.h)
 
+    def test_public_table_qr_list_needs_no_login(self):
+        r = self.client.get("/api/public/tables/")
+        self.assertEqual(r.status_code, 200)
+        self.assertEqual(r.data[0]["token"], self.table.token)
+        self.table.is_active = False
+        self.table.save()
+        self.assertEqual(self.client.get("/api/public/tables/").data, [])
+
     def test_unknown_table_is_refused(self):
         self.assertEqual(self.client.get("/api/t/not-a-real-token/menu/").status_code, 404)
         self.table.is_active = False

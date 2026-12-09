@@ -485,6 +485,21 @@ table.data tr:hover td { background: #fdfaf6; }
   .dish-foot { padding-left: 14px; }
 }
 
+/* Public table QR page */
+.hero-actions { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; margin-top: 24px; }
+.muted-light { color: #c9b6a4; font-size: 0.9rem; }
+.qr-public { min-height: 100vh; background: linear-gradient(160deg, var(--espresso) 0%, #1c110b 100%); color: #f7ede2; }
+.qr-public .brand small { color: #c9b6a4; }
+.qr-public-intro { text-align: center; padding: 10px 6vw 26px; }
+.qr-public-intro h1 { color: #fff; font-size: clamp(1.8rem, 4vw, 2.8rem); margin-bottom: 8px; }
+.qr-public-intro p { color: #d9c8b8; max-width: 560px; margin: 0 auto; }
+.qr-public-msg { text-align: center; margin: 10px auto; max-width: 520px; }
+.qr-public-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 18px; padding: 0 6vw 40px; }
+.qr-public-card { background: var(--cream); color: var(--ink); text-decoration: none; border-radius: 22px; padding: 20px; display: grid; justify-items: center; gap: 8px; text-align: center; box-shadow: 0 14px 40px rgba(0,0,0,.35); transition: transform .15s; border: 0; }
+.qr-public-card:hover { transform: translateY(-4px); }
+.qr-white { background: #fff; padding: 10px; border-radius: 14px; border: 1px solid var(--line); }
+.qr-public-meta { display: flex; gap: 8px; align-items: center; font-size: 0.85rem; color: var(--muted); }
+
 /* ---------- print: only the QR cards ---------- */
 @media print {
   body * { visibility: hidden; }
